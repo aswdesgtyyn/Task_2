@@ -37,7 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'requester.apps.RequesterConfig'
+    'requester.apps.RequesterConfig',
     'coordinator.apps.CoordinatorConfig'
 ]
 
