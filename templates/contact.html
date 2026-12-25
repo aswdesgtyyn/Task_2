@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us | Carpooler</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="{% url 'home' %}" class="logo">Carpooler</a>
+    <div class="nav-links">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'about' %}">About</a>
+      <a href="{% url 'contact' %}" class="active">Contact us</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <h1>Contact us</h1>
+    <p class="intro">Have a question or a problem with a ride? Send us an email and we'll help you sort it out.</p>
+
+    <h2>Email</h2>
+    <p><a href="mailto:email@example.com">email@example.com</a></p>
+
+    <h2>What to include</h2>
+    <p>Tell us your name, your route and the date of the ride, so we can find it quickly.</p>
+  </main>
+
+  <footer>Carpooler, carpooling for students</footer>
+
+</body>
+</html>

@@ -1,12 +1,31 @@
-<<!DOCTYPE HTML>
-<html>
-    <head>
-        <title>Error 403 : Access Denied</title>
-    </head>
-    <body>
-        <h1>Error 403 : Access Denied</h1>
-        <p>
-            Your access has been denied for this page!
-        </p>
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access denied | Carpooler</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="{% url 'home' %}" class="logo">Carpooler</a>
+    <div class="nav-links">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'about' %}">About</a>
+      <a href="{% url 'contact' %}">Contact us</a>
+    </div>
+  </nav>
+
+  <main class="error">
+    <p class="error-code">403</p>
+    <h1>You don't have access to this page</h1>
+    <p>It may be for a different type of account. Log in with the right one and try again.</p>
+    <a href="{% url 'home' %}" class="btn btn-blue">Go to home</a>
+  </main>
+
+  <footer>Carpooler, carpooling for students</footer>
+
 </body>
 </html>

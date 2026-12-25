@@ -1,12 +1,31 @@
-<!DOCTYPE HTML>
-<html>
-    <head>
-        <title>Error 404 : Not Found</title>
-    </head>
-    <body>
-        <h1>Error 404 : Not Found</h1>
-        <p>
-            The Requested Page was not Found!
-        </p>
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | Carpooler</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="{% url 'home' %}" class="logo">Carpooler</a>
+    <div class="nav-links">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'about' %}">About</a>
+      <a href="{% url 'contact' %}">Contact us</a>
+    </div>
+  </nav>
+
+  <main class="error">
+    <p class="error-code">404</p>
+    <h1>Page not found</h1>
+    <p>This page doesn't exist or has been moved. Check the address and try again.</p>
+    <a href="{% url 'home' %}" class="btn btn-blue">Go to home</a>
+  </main>
+
+  <footer>Carpooler, carpooling for students</footer>
+
 </body>
 </html>
