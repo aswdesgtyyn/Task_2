@@ -13,7 +13,7 @@ class Student(models.Model):
 class Request(models.Model):
     dest = models.CharField(max_length=20, choices=['Delhi', 'Jaipur'])
     time = models.TimeField()
-    completed = False
+    completed = models.BooleanField(default=False)
 
     
 
