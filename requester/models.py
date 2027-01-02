@@ -1,5 +1,9 @@
 from django.db import models
 
+class Destination(models.TextChoices):
+    DEL = "Delhi", "Delhi"
+    JPR = "Jaipur", "Jaipur"
+
 class Student(models.Model):
     YEAR_CHOICES = [(y, str(y)) for y in range(2026, 2010, -1)]
 
@@ -11,7 +15,7 @@ class Student(models.Model):
 
 
 class Request(models.Model):
-    dest = models.CharField(max_length=20, choices=['Delhi', 'Jaipur'])
+    dest = models.CharField(max_length=10, choices=Destination.choices)
     time = models.TimeField()
     completed = models.BooleanField(default=False)
 

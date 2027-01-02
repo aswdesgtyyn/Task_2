@@ -1,3 +1,7 @@
 from django.contrib import admin
 
-# Register your models here.
+admin.site.site_header = "Carpooler App Admin"
+admin.site.site_title = "Carpooler Portal"
+admin.site.index_title = "Carpooler Dashboard"
+
+
